@@ -1,5 +1,5 @@
 # 💫 About Me:
-##  Hi, I'm Mohsin Ali Khan<br><br>Computer Science student passionate about Cybersecurity, AI, and Cloud Security.<br><br>I enjoy building security tools, experimenting with offensive security techniques, and developing systems that detect and prevent cyber threats.<br><br>Currently working on:<br>- AI-Based Cloud Pentesting Framework<br>- AI-Based Insider Threat Detection System<br>- Security tools and automation projects<br><br>Interests:<br>- Penetration Testing<br>- Red Teaming<br>- Cloud Security<br>- Threat Detection Systems<br>- AI in Cybersecurity
+##  Hi, I'm Mohsin Ali Khan<br><br>Computer Science student passionate about Cybersecurity, AI, and Cloud Security.<br><br>I enjoy building security tools, experimenting with defensive security techniques, and developing systems that detect and prevent cyber threats.<br><br>Currently working on:<br>- AI-Based Cloud Pentesting Framework<br>- AI-Based Insider Threat Detection System<br>- Security tools and automation projects<br><br>Interests:<br>- Penetration Testing<br>- Blue Teaming<br>- Cloud Security<br>- Threat Detection Systems<br>- AI in Cybersecurity
 
 
 ## 🌐 Socials:
